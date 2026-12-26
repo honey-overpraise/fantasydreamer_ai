@@ -1,0 +1,44 @@
+#ifndef _BOARD_CONFIG_H_
+#define _BOARD_CONFIG_H_
+
+#include <driver/gpio.h>
+
+#define CONFIG_EXAMPLE_LCD_CONTROLLER_SSD1306 1
+
+#define AUDIO_INPUT_SAMPLE_RATE  24000
+#define AUDIO_OUTPUT_SAMPLE_RATE 24000
+
+#define AUDIO_I2S_MIC_GPIO_WS   GPIO_NUM_41
+#define AUDIO_I2S_MIC_GPIO_SCK  GPIO_NUM_42
+#define AUDIO_I2S_MIC_GPIO_DIN  GPIO_NUM_40
+
+#define AUDIO_I2S_SPK_GPIO_DOUT GPIO_NUM_45
+#define AUDIO_I2S_SPK_GPIO_BCLK GPIO_NUM_46
+#define AUDIO_I2S_SPK_GPIO_LRCK GPIO_NUM_47
+
+
+#define BUILTIN_LED_GPIO        GPIO_NUM_NC
+#define BOOT_BUTTON_GPIO        GPIO_NUM_0
+#define VOLUME_UP_BUTTON_GPIO   GPIO_NUM_NC
+#define VOLUME_DOWN_BUTTON_GPIO GPIO_NUM_NC
+
+#define DISPLAY_WIDTH   128
+#define DISPLAY_HEIGHT  64
+#define DISPLAY_SDA_PIN GPIO_NUM_38
+#define DISPLAY_SCL_PIN GPIO_NUM_39
+#define EXAMPLE_LCD_PIXEL_CLOCK_HZ    (400 * 1000)
+#define EXAMPLE_PIN_NUM_RST           GPIO_NUM_NC
+#define EXAMPLE_I2C_HW_ADDR           0x3C
+// Bit number used to represent command and parameter
+#define EXAMPLE_LCD_CMD_BITS           8
+#define EXAMPLE_LCD_PARAM_BITS         8
+//翻转
+#define DISPLAY_MIRROR_X true
+#define DISPLAY_MIRROR_Y true
+#define DISPLAY_SWAP_XY false
+
+#define DISPLAY_OFFSET_X  0
+#define DISPLAY_OFFSET_Y  0
+
+
+#endif // _BOARD_CONFIG_H_
